@@ -14,4 +14,8 @@ welcome_label.pack(pady=20)
 black_scholes_button = tk.Button(root, text="Black-Scholes Calculator", font=("Arial", 12), command=open_black_scholes)
 black_scholes_button.pack(pady=10)
 
+# Button to open Monte Carlo Simulation Window
+# monte_carlo_button = tk.Button(root, text="Monte Carlo Calculator", font=("Arial", 12), command=open_monte_carlo)
+# monte_carlo_button.pack(pady=10)
+
 root.mainloop()
