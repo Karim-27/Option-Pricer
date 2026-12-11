@@ -7,8 +7,8 @@ def valid_inputs(stock_price, strike_price, interest_rate, time_maturity, volati
         return "Stock price must be positive"
     elif strike_price <= 0:
         return "Strike price must be positive"
-    elif interest_rate <= 0:
-        return "Interest rate must be positive"
+    elif interest_rate < 0:
+        return "Interest rate cannot be negative"
     elif time_maturity <= 0:
         return "Time to maturity must be positive"
     elif volatility <= 0:
@@ -19,7 +19,7 @@ def valid_inputs(stock_price, strike_price, interest_rate, time_maturity, volati
 def open_black_scholes():
     black_scholes = tk.Toplevel()
     black_scholes.title("Black-Scholes Calculator")
-    black_scholes.geometry("450x450")
+    black_scholes.minsize(450, 450)  # grows to fit the content (display scaling)
 
     inputs = [
     ("Stock Price: ", "stock_price_entry"),
